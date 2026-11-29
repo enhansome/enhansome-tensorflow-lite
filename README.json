@@ -15,11 +15,11 @@
             "id": 45717250,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:31:10Z",
-            "open_issues": 3396,
+            "last_commit": "2026-11-29T05:47:07Z",
+            "open_issues": 3431,
             "owner": "tensorflow",
             "repo": "tensorflow",
-            "stars": 201729,
+            "stars": 201801,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -375,7 +375,7 @@
                     "open_issues": 242,
                     "owner": "google-ai-edge",
                     "repo": "mediapipe",
-                    "stars": 37900,
+                    "stars": 37921,
                     "topics": [
                       "android",
                       "audio-processing",
@@ -414,7 +414,7 @@
                     "open_issues": 242,
                     "owner": "google-ai-edge",
                     "repo": "mediapipe",
-                    "stars": 37900,
+                    "stars": 37921,
                     "topics": [
                       "android",
                       "audio-processing",
@@ -507,7 +507,7 @@
                     "open_issues": 242,
                     "owner": "google-ai-edge",
                     "repo": "mediapipe",
-                    "stars": 37900,
+                    "stars": 37921,
                     "topics": [
                       "android",
                       "audio-processing",
@@ -567,7 +567,7 @@
                     "open_issues": 242,
                     "owner": "google-ai-edge",
                     "repo": "mediapipe",
-                    "stars": 37900,
+                    "stars": 37921,
                     "topics": [
                       "android",
                       "audio-processing",
@@ -637,7 +637,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77636,
+                    "stars": 77634,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T09:51:02.837Z"
@@ -679,7 +679,7 @@
                     "open_issues": 242,
                     "owner": "google-ai-edge",
                     "repo": "mediapipe",
-                    "stars": 37900,
+                    "stars": 37921,
                     "topics": [
                       "android",
                       "audio-processing",
@@ -725,7 +725,7 @@
                     "open_issues": 428,
                     "owner": "magenta",
                     "repo": "magenta",
-                    "stars": 19779,
+                    "stars": 19776,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T09:51:02.837Z"
@@ -847,7 +847,7 @@
                     "open_issues": 56,
                     "owner": "taki0112",
                     "repo": "UGATIT",
-                    "stars": 6104,
+                    "stars": 6103,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T09:51:02.837Z"
@@ -896,7 +896,7 @@
                     "open_issues": 72,
                     "owner": "SystemErrorWang",
                     "repo": "White-box-Cartoonization",
-                    "stars": 4004,
+                    "stars": 4005,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T09:51:02.837Z"
@@ -1189,7 +1189,7 @@
                 "open_issues": 151,
                 "owner": "mozilla",
                 "repo": "DeepSpeech",
-                "stars": 26773,
+                "stars": 26772,
                 "topics": [
                   "deep-learning",
                   "deepspeech",
@@ -1401,7 +1401,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77636,
+                "stars": 77634,
                 "topics": []
               },
               "first_seen": "2026-08-28T09:51:02.837Z"
@@ -1429,7 +1429,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77636,
+                "stars": 77634,
                 "topics": []
               },
               "first_seen": "2026-08-28T09:51:02.837Z"
@@ -1450,7 +1450,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77636,
+                "stars": 77634,
                 "topics": []
               },
               "first_seen": "2026-08-28T09:51:02.837Z"
@@ -1553,7 +1553,7 @@
             "open_issues": 242,
             "owner": "google-ai-edge",
             "repo": "mediapipe",
-            "stars": 37900,
+            "stars": 37921,
             "topics": [
               "android",
               "audio-processing",
@@ -1615,11 +1615,11 @@
             "id": 1198539,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:26:11Z",
+            "last_commit": "2026-11-28T21:57:27Z",
             "open_issues": 18,
             "owner": "lutzroeder",
             "repo": "netron",
-            "stars": 33734,
+            "stars": 33740,
             "topics": [
               "ai",
               "coreml",
@@ -1802,7 +1802,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T06:31:28.059Z",
+    "last_updated": "2026-11-29T05:51:46.204Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list of TensorFlow Lite models, samples, tutorials, tools and learning resources.",
@@ -1811,7 +1811,7 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2022-03-01T02:42:46Z",
-      "open_issues": 2,
+      "open_issues": 1,
       "owner": "margaretmz",
       "repo": "awesome-tensorflow-lite",
       "stars": 1397,
